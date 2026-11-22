@@ -1,1 +1,1 @@
-{"schemaVersion": 1, "label": "pipeline", "message": "warning", "color": "yellow", "cacheSeconds": 1800}
+{"schemaVersion": 1, "label": "pipeline", "message": "ok", "color": "brightgreen", "cacheSeconds": 1800}
