@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T09:06:05Z",
+  "generated_at": "2026-12-01T09:06:08Z",
   "incident_note": null,
-  "last_good_nightly": "2026-11-30",
-  "last_good_nightly_at": "2026-11-30T08:30:32Z",
+  "last_good_nightly": "2026-12-01",
+  "last_good_nightly_at": "2026-12-01T08:30:33Z",
   "nightly_mr": {
     "state": "merged",
-    "merged_at": "2026-11-30T08:37:17Z"
+    "merged_at": "2026-12-01T08:37:58Z"
   },
   "gxd_master": {
-    "committed_at": "2026-11-30T08:37:16Z"
+    "committed_at": "2026-12-01T08:37:56Z"
   },
   "artifacts": {
-    "nightly": "2026-11-29T11:10:06Z",
-    "weekly": "2026-11-23T14:13:34Z"
+    "nightly": "2026-11-30T11:10:34Z",
+    "weekly": "2026-11-30T14:14:53Z"
   },
   "open_incident": false,
   "overall": "green",
